@@ -1,0 +1,23 @@
+import math
+
+def factorial(n):
+    return math.factorial(n)
+
+numbers = [10, 20, 30, 40, 50]
+
+print("----- FACTORIAL -----")
+n = int(input("Enter a number: "))
+print("Factorial:", factorial(n))
+
+print("\n----- LIST OPERATIONS -----")
+print("Numbers:", numbers)
+print("Maximum:", max(numbers))
+print("Minimum:", min(numbers))
+print("Sum:", sum(numbers))
+print("Average:", sum(numbers) / len(numbers))
+print("Length:", len(numbers))
+
+print("\n----- MATH FUNCTIONS -----")
+print("Square root of 25:", math.sqrt(25))
+print("Factorial of 5:", math.factorial(5))
+print("Value of PI:", math.pi)
