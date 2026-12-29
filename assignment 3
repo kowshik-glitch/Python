@@ -1,0 +1,17 @@
+a = 100
+b = 45.67
+c = """Python"""
+d = False
+e = [10, 20, 30]
+f = 3.14
+g = """2026"""
+h = True
+
+print("Value:", a, "Data type:", type(a))
+print("Value:", b, "Data type:", type(b))
+print("Value:", c, "Data type:", type(c))
+print("Value:", d, "Data type:", type(d))
+print("Value:", e, "Data type:", type(e))
+print("Value:", f, "Data type:", type(f))
+print("Value:", g, "Data type:", type(g))
+print("Value:", h, "Data type:", type(h))
