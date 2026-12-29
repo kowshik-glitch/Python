@@ -1,0 +1,25 @@
+marks = 85
+attendance = 90
+disciplinary_issue = False
+
+print("----- MIXED EXPRESSIONS -----")
+print("10 + 5 * 2 =", 10 + 5 * 2)
+print("(10 + 5) * 2 =", (10 + 5) * 2)
+print("20 / 4 + 3 =", 20 / 4 + 3)
+print("2 ** 3 + 10 % 3 =", 2 ** 3 + 10 % 3)
+print("50 // 6 - 2 =", 50 // 6 - 2)
+
+print("\n----- SCHOLARSHIP ELIGIBILITY -----")
+if marks >= 80 and attendance >= 75 and disciplinary_issue == False:
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+subjects = ["Python", "DBMS", "Java", "Networks", "AI"]
+subject = input("\nEnter subject name to search: ")
+
+print("\n----- SUBJECT MEMBERSHIP -----")
+if subject in subjects:
+    print(subject, "is present in the list")
+else:
+    print(subject, "is not present in the list")
