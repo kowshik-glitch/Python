@@ -1,0 +1,32 @@
+import math
+
+def rectangle_area(length, breadth):
+    return length * breadth
+
+def rectangle_perimeter(length, breadth):
+    return 2 * (length + breadth)
+
+def circle_area(radius):
+    return math.pi * radius * radius
+
+def student_details(name, department, register_number):
+    print("Student Name:", name)
+    print("Department:", department)
+    print("Register Number:", register_number)
+
+length = 10
+breadth = 5
+radius = 7
+
+print("----- RECTANGLE -----")
+print("Area:", rectangle_area(length, breadth))
+print("Perimeter:", rectangle_perimeter(length, breadth))
+
+print("\n----- CIRCLE -----")
+print("Area:", round(circle_area(radius), 2))
+
+print("\n----- STUDENT DETAILS -----")
+student_details("Asha", "CSE", 240101)
+
+print("\n----- STUDENT DETAILS -----")
+student_details("Rahul", "ECE", 240102)
