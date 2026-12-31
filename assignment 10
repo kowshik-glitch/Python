@@ -1,0 +1,32 @@
+num = int(input("Enter a number: "))
+
+if num > 0:
+    print("Positive")
+elif num < 0:
+    print("Negative")
+else:
+    print("Zero")
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Largest =", a)
+elif b >= a and b >= c:
+    print("Largest =", b)
+else:
+    print("Largest =", c)
+
+total = a + b
+print("Addition =", total)
+
+x = 5
+y = 10
+
+x = x + 2
+y = y - 3
+
+print("Final x =", x)
+print("Final y =", y)
+print("x + y =", x + y)
