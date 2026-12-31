@@ -1,0 +1,30 @@
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+area = length * width
+print("Area of rectangle:", area)
+
+m1 = float(input("Enter first mark: "))
+m2 = float(input("Enter second mark: "))
+m3 = float(input("Enter third mark: "))
+average = (m1 + m2 + m3) / 3
+print("Average of three marks:", average)
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+if a > b:
+    print("Largest number:", a)
+elif b > a:
+    print("Largest number:", b)
+else:
+    print("Both numbers are equal")
+
+mark1 = float(input("Enter first mark: "))
+mark2 = float(input("Enter second mark: "))
+mark3 = float(input("Enter third mark: "))
+
+total = mark1 + mark2 + mark3
+average = total / 3
+
+print("Total marks:", total)
+print("Average marks:", average)
