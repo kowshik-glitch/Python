@@ -1,0 +1,51 @@
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+num = int(input("Enter a number to check palindrome: "))
+original = num
+reverse = 0
+
+temp = num
+while temp > 0:
+    digit = temp % 10
+    reverse = reverse * 10 + digit
+    temp //= 10
+
+if original == reverse:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
+
+num = int(input("Enter a number to reverse: "))
+reverse = 0
+
+while num > 0:
+    digit = num % 10
+    reverse = reverse * 10 + digit
+    num //= 10
+
+print("Reversed Number:", reverse)
+
+text = input("Enter a word: ")
+count = 0
+
+for ch in text.lower():
+    if ch in "aeiou":
+        count += 1
+
+print("Number of Vowels:", count)
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Largest Number:", a)
+elif b >= a and b >= c:
+    print("Largest Number:", b)
+else:
+    print("Largest Number:", c)
