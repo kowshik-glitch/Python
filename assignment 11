@@ -1,0 +1,30 @@
+import math
+
+radius = float(input("Enter radius: "))
+circle_area = math.pi * radius * radius
+print("Area of Circle:", round(circle_area, 2))
+
+length = float(input("Enter rectangle length: "))
+width = float(input("Enter rectangle width: "))
+rectangle_area = length * width
+print("Area of Rectangle:", rectangle_area)
+
+principal = float(input("Enter principal amount: "))
+rate = float(input("Enter rate of interest: "))
+time = float(input("Enter time in years: "))
+simple_interest = (principal * rate * time) / 100
+print("Simple Interest:", simple_interest)
+
+celsius = float(input("Enter temperature in Celsius: "))
+fahrenheit = (celsius * 9 / 5) + 32
+print("Temperature in Fahrenheit:", fahrenheit)
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+num3 = float(input("Enter third number: "))
+
+total = num1 + num2 + num3
+average = total / 3
+
+print("Total:", total)
+print("Average:", average)
